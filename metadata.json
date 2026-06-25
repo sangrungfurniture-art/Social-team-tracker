@@ -1,0 +1,6 @@
+{
+  "name": "Social Team Tracker",
+  "description": "แอปพลิเคชันติดตามงานและคอนเทนต์สำหรับทีม Social Media และ Content Creator ออกแบบสำหรับใช้งานบนมือถือเป็นหลัก",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
